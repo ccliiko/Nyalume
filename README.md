@@ -4,6 +4,28 @@
 
 Nyalume 将 AI 对话、桌面陪伴与日常工具放在一起。你可以通过桌宠、网页或命令行与它交流，使用长期记忆、文件处理、资料检索、陪伴专注等功能。
 
+## 实机预览
+
+![Windows 桌面聊天界面与右侧的 Unity 桌宠 Eku](assets/readme/desktop-chat.webp)
+
+<details>
+<summary>查看 Unity 桌宠近照</summary>
+
+<img src="assets/readme/eku-desktop.webp" alt="趴卧中的 Unity 桌宠 Eku" width="420">
+
+</details>
+
+<details>
+<summary>观看桌宠动作演示（13 秒，v0.5.0）</summary>
+
+<img src="assets/readme/eku-pose-demo.webp" alt="Eku 从站立切换到蹲姿和趴卧" width="560">
+
+片段来自 v0.5.0 宣发视频。
+
+</details>
+
+[更多实机截图](https://www.nyalume.chat/projects/nyalume/) · [Eku 模型署名](THIRD_PARTY_NOTICES.md#eku-内置-unity-桌宠)
+
 ## 功能
 
 独立的 **网页小窝预览版** 支持邮箱验证注册、自带阿里云百炼中国内地（北京地域）的千问 API Key 聊天、账号隔离的陪伴记忆，调用额度由自己的百炼账号承担，
